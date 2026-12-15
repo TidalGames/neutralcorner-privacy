@@ -1,11 +1,10 @@
 # Neutral Corner privacy policy
 
-DRAFT for TidalGames to read, fill in and host. Replace every [bracketed] part before publishing. This is not legal
-advice. Update it whenever the game starts collecting something new.
 
-Last updated: [date you publish it]
 
-Neutral Corner is a VR boxing game for Meta Quest made by TidalGames ("we"). This policy explains what information the
+Last updated: 12/14/2026
+
+Neutral Corner is a VR boxing game for Meta Quest made by TidalGames. This policy explains what information the
 game uses, why, who it is shared with, and how to ask for it to be deleted.
 
 ## What stays on your headset
